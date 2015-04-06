@@ -4,7 +4,7 @@ This will be a huge community project where everybody can add anything to the wo
 
 Im new to github so bear with me.
 
-If you want to create an area, follow these steps:
+If you want to create an area, follow these steps:  
     1) download the map editor and follow the instructions inside  
     2) follow the instructions commented in the editor  
     3) when you are done send me the .txt file and any pictures you had for tiles.
